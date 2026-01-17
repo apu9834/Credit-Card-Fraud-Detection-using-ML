@@ -79,11 +79,11 @@ streamlit run main_app.py
 ```
 
 ## 📈 Model Performance
-- **Algorithm**: [Your ML algorithm here]
-- **Accuracy**: [Your accuracy score]
-- **Precision**: [Your precision score]
-- **Recall**: [Your recall score]
-- **F1-Score**: [Your F1 score]
+- **Algorithm**: []
+- **Accuracy**: []
+- **Precision**: []
+- **Recall**: []
+- **F1-Score**: []
 
 ## 🤝 Contributing
 1. Fork the repository
