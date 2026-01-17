@@ -18,7 +18,7 @@ The project includes a user-friendly web application built with Streamlit that a
 - Receive clear recommendations
 
 ## 🛠️ Technologies Used
-- **Python 3.x**
+- **Python 3.1**
 - **Streamlit** - Web application framework
 - **scikit-learn** - Machine learning algorithms
 - **pandas** - Data manipulation and analysis
@@ -77,13 +77,6 @@ streamlit run main_app.py
 ```
 1.0, -2.5, 0.8, 1.2, -0.3, 0.5, -1.1, 0.2, 0.9, -0.7, 1.3, -0.4, 0.6, -0.8, 1.1, -0.2, 0.3, -0.9, 0.7, -1.4, 0.1, -0.5, 1.6, -0.6, 0.4, -1.0, 0.8, -0.3, 149.62
 ```
-
-## 📈 Model Performance
-- **Algorithm**: []
-- **Accuracy**: []
-- **Precision**: []
-- **Recall**: []
-- **F1-Score**: []
 
 ## 🤝 Contributing
 1. Fork the repository
